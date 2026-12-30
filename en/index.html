@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Untempted: block the apps that distract you</title>
+<meta name="description" content="Free Android app that blocks apps, sets usage limits and has a strict mode so you stick to your own rules.">
+<meta name="theme-color" content="#1f62d8">
+<link rel="canonical" href="https://untemptedapp.github.io/en/">
+<link rel="alternate" hreflang="es" href="https://untemptedapp.github.io/">
+<link rel="alternate" hreflang="en" href="https://untemptedapp.github.io/en/">
+<meta property="og:title" content="Untempted: block the apps that distract you">
+<meta property="og:description" content="Free Android app that blocks apps, sets usage limits and has a strict mode so you stick to your own rules.">
+<meta property="og:image" content="https://untemptedapp.github.io/img/logo.png">
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header class="hero"><div class="in">
+<div class="top"><img src="../img/logo.svg" alt="" width="42" height="42"><span>Untempted</span>
+<nav><a class="opt" href="#install">Install</a><a class="opt" href="#permissions">Permissions</a><a href="../" lang="es">Español</a></nav></div>
+<div class="grid"><div class="copy">
+<h1>Block the apps that distract you</h1>
+<p class="lead">You decide which apps, for how long and at what times. Untempted makes sure you stick to it.</p>
+<a class="btn" href="https://github.com/untemptedapp/untemptedapp.github.io/releases/latest/download/untempted.apk">Download for Android</a>
+<p class="meta">Free, no ads. Android 7 or later, 29 MB. <a href="#install">How to install it</a></p>
+</div>
+<div class="phone"><img src="../img/lock-en.png" width="720" height="1405" alt="Untempted screen over Instagram: daily usage limit reached, 5 h 30 min left."></div>
+</div></div></header>
+<main>
+<section class="band"><div class="in two">
+<div class="pic"><div class="phone"><img src="../img/blocks-en.png" width="720" height="1405" loading="lazy" alt="List with three sample blocks: Social media, Study and Sleep."></div></div>
+<div class="stack"><h2>Group apps into blocks</h2><p class="lead">Each block has its own apps and its own rules. Create as many as you like.</p><ul class="rules">
+<li><h3>Usage limit</h3><p>A daily amount of time for the whole block or for each app. It can also count only at certain hours.</p></li>
+<li><h3>Schedule</h3><p>Apps stay blocked between the hours you choose, even past midnight.</p></li>
+<li><h3>Days and places</h3><p>A block can apply only on weekdays, or only at the library or at home.</p></li>
+</ul></div>
+</div></section>
+<section class="band pale"><div class="in focus"><h2>Focus: the whole phone on pause</h2><div class="stack"><p class="lead">Choose how long and the phone stays blocked until it ends. Only calls and the apps you have allowed remain available.</p><p>Once started it cannot be cancelled. Try a few minutes first.</p></div></div></section>
+<section class="band navy"><div class="in two">
+<div class="stack"><h2>Strict mode, so you can’t cheat</h2><p class="lead">It is optional. Once on, breaking your own rules is no longer a matter of two taps.</p><ul class="rules">
+<li><h3>Loosening takes 24 hours</h3><p>Removing or reducing restrictions applies the next day. Adding them applies right away.</p></li>
+<li><h3>No shortcuts</h3><p>Untempted cannot be uninstalled or have its permissions removed, and the phone’s date and time cannot be changed.</p></li>
+</ul><p class="warn"><b>Before turning it on:</b> turning strict mode off also takes 24 hours. Until then you will not be able to uninstall the app. Check first that your blocks are set up correctly.</p></div>
+<div class="pic"><div class="phone"><img src="../img/serious-en.png" width="720" height="1405" loading="lazy" alt="Strict mode screen, with a change that will apply the next day."></div></div>
+</div></section>
+<section class="band" id="install"><div class="in"><h2>How to install it</h2>
+<ol class="steps">
+<li><div><h3>Download the file</h3><p>Tap <b>Download for Android</b> on your phone. The browser may warn you that the file comes from outside Google Play.</p></div></li>
+<li><div><h3>Open it and install</h3><p>The first time, Android asks for permission to install apps from the browser. Allow it, go back and tap <b>Install</b>. You can remove that permission afterwards.</p></div></li>
+<li><div><h3>Open Untempted and go to Settings</h3><p>The missing permissions are listed there, each with a button that takes you to its screen.</p></div></li>
+<li><div><h3>If Android says “Restricted setting”</h3><p>This is normal on Android 13 or later for apps from outside Google Play. Go to <b>Settings → Apps → Untempted</b>, tap the three dots at the top and choose <b>Allow restricted settings</b>. Then turn the permission on again. Names may vary by phone.</p></div></li>
+<li><div><h3>Create your first block</h3><p>In the <b>Blocks</b> tab, tap <b>+</b>, choose the apps and set your rules.</p></div></li>
+</ol></div></section>
+<section class="band pale" id="permissions"><div class="in"><h2>What permissions it asks for, and why</h2><p class="lead" style="margin-top:20px">Blocking other apps requires sensitive permissions. Your blocks, usage and location are not sent to the developer.</p>
+<table class="perms"><tbody>
+<tr><th scope="row">Accessibility</th><td>To know which app is open so it can be blocked. In strict mode, it also detects the Settings screens that would let you bypass it.</td><td>Required</td></tr>
+<tr><th scope="row">Usage access</th><td>To measure how long you have used each app.</td><td>Required</td></tr>
+<tr><th scope="row">Display over other apps</th><td>To cover the blocked app with the block screen.</td><td>Required</td></tr>
+<tr><th scope="row">Background activity and autostart</th><td>To stop the phone from closing Untempted and halting the blocking.</td><td>Depends on phone</td></tr>
+<tr><th scope="row">Notifications</th><td>To warn you when an app is running out of time.</td><td>Optional</td></tr>
+<tr><th scope="row">Location</th><td>To apply blocks only at certain places.</td><td>Optional</td></tr>
+<tr><th scope="row">Device administrator</th><td>To prevent uninstalling in strict mode. It cannot erase or lock the phone.</td><td>Strict mode only</td></tr>
+</tbody></table>
+<p style="margin-top:28px"><a href="privacy.html">Read the privacy policy</a></p></div></section>
+<section class="band"><div class="in"><h2 style="margin-bottom:32px">Frequently asked questions</h2>
+<details><summary>Why is it not on Google Play?</summary><p>For now it is only distributed from this website. Always download it from here, not from other pages.</p></details>
+<details><summary>How do I uninstall it?</summary><p>Like any other app, if strict mode is off. If it is on, turn it off first in the Strict mode tab: hold the button for 10 seconds and wait 24 hours.</p></details>
+<details><summary>How do I update it?</summary><p>Download the new version from this website and install it over the old one. Your blocks are kept. The app does not update itself.</p></details>
+<details><summary>Does it work on my phone?</summary><p>It needs Android 7 or later. So far it has mostly been tested on a Xiaomi. If something fails on yours, write to <a href="mailto:untemptedapp@gmail.com">untemptedapp@gmail.com</a> and mention the model.</p></details>
+<details><summary>Is there an iPhone version?</summary><p>No, it is only for Android.</p></details>
+</div></section>
+<section class="band coffee"><div class="stack" style="gap:12px"><h2>Buy me a coffee</h2><p>Untempted is free and has no paid features. If it helps you, you can support the project on Ko-fi.</p></div><a class="btn" href="https://ko-fi.com/untemptedapp">Go to Ko-fi</a></section>
+</main>
+<footer><span>Untempted</span><a href="privacy.html">Privacy</a><a href="mailto:untemptedapp@gmail.com">untemptedapp@gmail.com</a></footer>
+</body>
+</html>
